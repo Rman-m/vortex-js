@@ -1,15 +1,27 @@
-.main{
-  display: grid;
-  place-items: center;
+.main {
+	display: grid;
+	place-items: center;
+}
+#vortex {
+	border: 1px solid gray;
+}
+.form-item {
+	width: 5rem;
+}
 
+#form {
+	margin: 1rem;
 }
-#vortex{
-  border:1px solid gray;
+.form-items-container {
+	background-color: #3e3e;
+	padding: 1rem;
+	display: flex;
+	gap: 1rem;
 }
-.form-item{
-  width:5rem
+.ranges {
+	display: flex;
+	margin: 2rem 0;
 }
-
-#form{
-  margin: 1rem;
+.ranges > input {
+	width: 70%;
 }

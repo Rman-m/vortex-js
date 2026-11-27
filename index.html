@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
 		<meta
@@ -15,24 +15,52 @@
 	<body>
 		<main class="main">
 			<form id="form">
-				<label for="multiplier">Multiplier :</label>
-				<input
-					type="number"
-					id="multiplier"
-					name="multiplier"
-					class="form-item multiplier"
-					type="text"
-                    value="8"
-				/>
-				<label for="modulus">Modulus :</label>
-				<input
-					type="number"
-					id="modulus"
-					name="modulus"
-					class="form-item modulus"
-					type="text"
-                    value="2"
-				/>
+				<div class="form-items-container">
+					<label for="multiplier">Multiplier :</label>
+					<input
+						type="number"
+						id="multiplier"
+						name="multiplier"
+						class="form-item multiplier"
+						type="text"
+						value="8"
+					/>
+					<label for="modulus">Modulus :</label>
+					<input
+						type="number"
+						id="modulus"
+						name="modulus"
+						class="form-item modulus"
+						type="text"
+						value="2"
+					/>
+				</div>
+				<div class="ranges">
+					<label for="multiplier">Multiplier :</label>
+					<input
+						type="range"
+						id="multiplier-range"
+						name="multiplier-range"
+						class="form-item multiplier-range"
+						type="text"
+						value="8"
+						min="0"
+						max="200"
+					/>
+				</div>
+				<div class="ranges">
+					<label for="modulus">Modulus :</label>
+					<input
+						type="range"
+						id="modulus-range"
+						name="modulus-range"
+						class="form-item modulus-range"
+						type="text"
+						value="2"
+						min="0"
+						max="50"
+					/>
+				</div>
 			</form>
 			<canvas width=" 500" height="500" id="vortex"></canvas>
 		</main>
