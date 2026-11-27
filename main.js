@@ -7,9 +7,9 @@ const selectors = {
 };
 
 const { x, y, r } = {
-	x: 250,
-	y: 250,
-	r: 200,
+	x: 150,
+	y: 150,
+	r: 100,
 };
 
 const ctx = selectors.canvas.getContext("2d");
